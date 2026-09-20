@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quanshanjob.cn/sitemap.xml
